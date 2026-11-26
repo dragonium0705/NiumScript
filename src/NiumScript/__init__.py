@@ -1,3 +1,1 @@
-
-class NiumScript:
-	pass
+from .main import create_project
