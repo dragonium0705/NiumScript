@@ -1,1 +1,1 @@
-from .main import create_project
+from .main import create_project, compile

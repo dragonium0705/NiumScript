@@ -16,6 +16,7 @@ class GenerateProject:
 		os.makedirs(assets_folder, exist_ok=True)
 		
 		info = {
+			"schema": "dragonium99m/NiumScript",
 			"project_name": self.project_name,
 			"namespace": self.namespace,
 			"pack_version": [1, 0, 0],
@@ -24,7 +25,7 @@ class GenerateProject:
 			"description": "nothing yet :p",
 			"__uuid": self.uuids
 		}
-		info_path = os.path.join(folder, "info.json")
+		info_path = os.path.join(folder, "info.niumscript")
 		
 		with open(info_path, "w") as f:
-			json.dump(info, f, indent=4)
+			f.write("\n".join(f"{keys} {value}" for keys, value in info.items()))
