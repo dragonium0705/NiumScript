@@ -27,5 +27,5 @@ class GenerateProject:
 		}
 		info_path = os.path.join(folder, "info.niumscript")
 		
-		with open(info_path, "w") as f:
-			f.write("\n".join(f"{keys} {value}" for keys, value in info.items()))
+		with open(info_path, "w", encoding="utf-8") as f:
+			json.dump(info, f, indent=4)
