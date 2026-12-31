@@ -14,7 +14,7 @@ class GenerateProject:
 		
 		assets_folder = os.path.join(folder, "assets")
 		os.makedirs(assets_folder, exist_ok=True)
-		
+
 		info = {
 			"schema": "dragonium99m/NiumScript",
 			"project_name": self.project_name,
