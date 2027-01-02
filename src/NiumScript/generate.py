@@ -7,11 +7,11 @@ class GenerateProject:
 		self.project_name = project_name
 		self.namespace     = namespace 
 		self.uuids               = [str( uuid.uuid4() ) for _ in range(5)]
-		
+
 	def create(self, path = ""):
 		folder = os.path.join(path, self.project_name)
 		os.makedirs(folder, exist_ok=True)
-		
+
 		assets_folder = os.path.join(folder, "assets")
 		os.makedirs(assets_folder, exist_ok=True)
 
